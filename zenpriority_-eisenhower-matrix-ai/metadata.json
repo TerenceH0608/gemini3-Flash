@@ -1,0 +1,7 @@
+{
+  "name": "ZenPriority: Eisenhower Matrix AI",
+  "description": "A sophisticated time management application using the Eisenhower Matrix (4 Quadrants) and Gemini AI to intelligently prioritize, categorize, and break down tasks.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
