@@ -1,0 +1,8 @@
+{
+  "name": "Gemini UltraCam Pro",
+  "description": "A high-performance camera application featuring 4K/2K/1080p resolution controls, AI-powered scene analysis, and video recording capabilities.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
